@@ -1,0 +1,51 @@
+.theme-sapphire-reception {
+  color-scheme: dark;
+  --paper: #101b24;
+  --surface: #172937;
+  --ink: #fff3dc;
+  --muted: #dbcebd;
+  --accent: #e9b988;
+  --accent-ink: #18212a;
+  --line: #655045;
+  --display: 'Baskerville', 'Palatino Linotype', Georgia, serif;
+  --art-position: 69% center;
+  --veil: linear-gradient(90deg, #0d171f 2%, #0d171fd6 35%, #0d171f25 100%);
+}
+
+.theme-sapphire-reception .site-header { border-image: linear-gradient(90deg, #9a7250, #6a5645 80%, transparent) 1; }
+.theme-sapphire-reception .brand { color: #f6cf9e; }
+
+.theme-sapphire-reception .hero {
+  border: 1px solid #a7805c;
+  border-radius: 2px;
+  box-shadow: 0 0 0 4px var(--paper), 0 0 0 5px #655045;
+}
+
+.theme-sapphire-reception .hero-copy h1 {
+  font-weight: 400;
+  letter-spacing: -.05em;
+}
+
+.theme-sapphire-reception .reveal-button {
+  border: 1px solid #b18b66;
+  border-radius: 1px;
+}
+
+.theme-sapphire-reception .hero-detail {
+  border-block: 1px solid #8c6b50;
+  border-radius: 0;
+  background: #12202bee;
+}
+
+.theme-sapphire-reception .hero-detail p { white-space: pre-line; }
+
+.theme-sapphire-reception .event-card {
+  border-radius: 0;
+  background-image: linear-gradient(110deg, #2c34451a, transparent 45%);
+}
+
+@media (max-width: 720px) {
+  .theme-sapphire-reception .hero--cover .hero-visual::after {
+    background: linear-gradient(0deg, #0d171ff5 0%, #0d171fbd 42%, #0d171f1a 90%);
+  }
+}
