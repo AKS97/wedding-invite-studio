@@ -1,0 +1,144 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f8f1e5">
+  <meta name="description" content="The wedding invitation and celebration schedule for Groom and Bride.">
+  <title>Groom &amp; Bride · Paper Pavilion</title>
+  <link rel="stylesheet" href="invitation.css">
+  <script src="invitation.js" defer></script>
+</head>
+<body id="top">
+  <a class="skip-link" href="#celebrations">Skip to wedding functions</a>
+  <header class="masthead site-width">
+    <a class="wordmark" href="#top" aria-label="Paper Pavilion, back to top">
+      <span class="paper-mark" aria-hidden="true"></span>
+      Paper Pavilion
+    </a>
+    <nav aria-label="Invitation">
+      <a class="masthead-link" href="#celebrations">Wedding functions <span aria-hidden="true">↘</span></a>
+    </nav>
+  </header>
+
+  <main class="site-width">
+    <section class="hero" aria-labelledby="couple">
+      <div class="hero-copy">
+        <div class="invite-label"><span aria-hidden="true"></span> The wedding of</div>
+        <h1 id="couple"><span>Groom</span> <span><i>&amp;</i> Bride</span></h1>
+        <p class="invite-date">19–21 November 2027</p>
+        <p class="invite-message">Together with our families, we invite you to celebrate our wedding.</p>
+        <button class="unfold-button" type="button" aria-controls="courtyard" aria-expanded="true" data-unfold hidden>
+          <span data-unfold-label>Unfold the invitation</span><span class="button-arrow" aria-hidden="true">↗</span>
+        </button>
+      </div>
+
+      <div class="invitation-stage" id="courtyard" data-pavilion>
+        <div class="invitation-stage__window">
+          <img class="courtyard-image" src="courtyard.webp" width="1536" height="1024" fetchpriority="high" alt="A layered paper-cut wedding courtyard with an ivory pavilion, terracotta arches and sage foliage.">
+          <div class="courtyard-announcement" aria-hidden="true">
+            <p class="courtyard-title">Groom <em>&amp;</em> Bride</p>
+            <p class="courtyard-date">19–21 November 2027</p>
+          </div>
+          <div class="courtyard-frame" aria-hidden="true"></div>
+          <div class="paper-flap paper-flap--left" aria-hidden="true"><span class="flap-motif"></span></div>
+          <div class="paper-flap paper-flap--right" aria-hidden="true"><span class="flap-motif"></span></div>
+          <button class="paper-seal" type="button" aria-label="Unfold the invitation" aria-controls="courtyard" data-stage-unfold hidden>
+            <span class="paper-mark" aria-hidden="true"></span>
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <section class="celebrations" id="celebrations" aria-labelledby="celebrations-title">
+      <header class="celebrations-header">
+        <span class="paper-mark" aria-hidden="true"></span>
+        <h2 id="celebrations-title">The celebrations</h2>
+      </header>
+
+      <div class="event-tabs" data-event-tabs>
+        <a class="event-tab theme-haldi" id="tab-haldi" href="#haldi">Haldi</a>
+        <a class="event-tab theme-mehendi" id="tab-mehendi" href="#mehendi">Mehendi</a>
+        <a class="event-tab theme-sangeet" id="tab-sangeet" href="#sangeet">Sangeet</a>
+        <a class="event-tab theme-wedding" id="tab-wedding" href="#wedding">Wedding</a>
+        <a class="event-tab theme-reception" id="tab-reception" href="#reception">Reception</a>
+      </div>
+
+      <article class="event-card theme-haldi" id="haldi" aria-labelledby="haldi-title">
+        <div class="event-card__copy">
+          <p class="event-card__day"><time datetime="2027-11-19">Friday, 19 November</time></p>
+          <h3 id="haldi-title">Haldi</h3>
+          <p class="event-card__note">Join us for a morning of turmeric blessings and family traditions.</p>
+          <dl class="event-details">
+            <div><dt>Time</dt><dd><time datetime="10:30">10:30 AM</time></dd></div>
+            <div><dt>Venue</dt><dd>Garden Courtyard</dd></div>
+            <div><dt>Dress code</dt><dd>Yellow or ivory</dd></div>
+          </dl>
+        </div>
+        <div class="event-card__art" aria-hidden="true"><span class="event-card__rosette"></span></div>
+      </article>
+
+      <article class="event-card theme-mehendi" id="mehendi" aria-labelledby="mehendi-title">
+        <div class="event-card__copy">
+          <p class="event-card__day"><time datetime="2027-11-19">Friday, 19 November</time></p>
+          <h3 id="mehendi-title">Mehendi</h3>
+          <p class="event-card__note">Spend the afternoon with us over henna, tea, and conversation.</p>
+          <dl class="event-details">
+            <div><dt>Time</dt><dd><time datetime="16:00">4:00 PM</time></dd></div>
+            <div><dt>Venue</dt><dd>Lotus Terrace</dd></div>
+            <div><dt>Dress code</dt><dd>Greens and florals</dd></div>
+          </dl>
+        </div>
+        <div class="event-card__art" aria-hidden="true"><span class="event-card__rosette"></span></div>
+      </article>
+
+      <article class="event-card theme-sangeet" id="sangeet" aria-labelledby="sangeet-title">
+        <div class="event-card__copy">
+          <p class="event-card__day"><time datetime="2027-11-20">Saturday, 20 November</time></p>
+          <h3 id="sangeet-title">Sangeet</h3>
+          <p class="event-card__note">An evening of performances and dancing with both families.</p>
+          <dl class="event-details">
+            <div><dt>Time</dt><dd><time datetime="19:00">7:00 PM</time></dd></div>
+            <div><dt>Venue</dt><dd>Terrace Pavilion</dd></div>
+            <div><dt>Dress code</dt><dd>Festive eveningwear</dd></div>
+          </dl>
+        </div>
+        <div class="event-card__art" aria-hidden="true"><span class="event-card__rosette"></span></div>
+      </article>
+
+      <article class="event-card theme-wedding" id="wedding" aria-labelledby="wedding-title">
+        <div class="event-card__copy">
+          <p class="event-card__day"><time datetime="2027-11-21">Sunday, 21 November</time></p>
+          <h3 id="wedding-title">Wedding</h3>
+          <p class="event-card__note">Please join us at the mandap as we take our vows.</p>
+          <dl class="event-details">
+            <div><dt>Time</dt><dd><time datetime="16:30">4:30 PM</time></dd></div>
+            <div><dt>Venue</dt><dd>Wedding Courtyard</dd></div>
+            <div><dt>Dress code</dt><dd>Traditional Indian attire</dd></div>
+          </dl>
+        </div>
+        <div class="event-card__art" aria-hidden="true"><span class="event-card__rosette"></span></div>
+      </article>
+
+      <article class="event-card theme-reception" id="reception" aria-labelledby="reception-title">
+        <div class="event-card__copy">
+          <p class="event-card__day"><time datetime="2027-11-21">Sunday, 21 November</time></p>
+          <h3 id="reception-title">Reception</h3>
+          <p class="event-card__note">Join us after the ceremony for dinner and time together.</p>
+          <dl class="event-details">
+            <div><dt>Time</dt><dd><time datetime="19:30">7:30 PM</time></dd></div>
+            <div><dt>Venue</dt><dd>Banquet Hall</dd></div>
+            <div><dt>Dress code</dt><dd>Formal eveningwear</dd></div>
+          </dl>
+        </div>
+        <div class="event-card__art" aria-hidden="true"><span class="event-card__rosette"></span></div>
+      </article>
+    </section>
+  </main>
+
+  <footer class="site-footer site-width">
+    <span>Groom <i>&amp;</i> Bride</span>
+    <a href="#top">Back to top <span aria-hidden="true">↑</span></a>
+  </footer>
+</body>
+</html>
