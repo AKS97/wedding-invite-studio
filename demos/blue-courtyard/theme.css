@@ -1,0 +1,46 @@
+.theme-blue-courtyard {
+  --paper: #eff5f8;
+  --surface: #fcfeff;
+  --ink: #162d42;
+  --muted: #465e73;
+  --accent: #214e7c;
+  --accent-ink: #f5fbff;
+  --line: #aebfd0;
+  --display: "Baskerville", "Palatino Linotype", Georgia, serif;
+  --art-position: 50% 48%;
+  background-image: linear-gradient(180deg, #fffefd 0%, #edf4f9 57%, #e2edf5 100%);
+}
+
+.theme-blue-courtyard .brand {
+  color: #214e7c;
+  letter-spacing: .065em;
+}
+
+.theme-blue-courtyard .hero-visual {
+  border: 1px solid #5f7794;
+  border-radius: 140px 140px 4px 4px;
+  box-shadow: 0 17px 40px #1c3e6528;
+}
+
+.theme-blue-courtyard .hero-copy h1 {
+  color: #214e7c;
+}
+
+.theme-blue-courtyard .schedule {
+  border-top: 3px double #8ca1b7;
+}
+
+.theme-blue-courtyard .event-tabs {
+  gap: .35rem;
+}
+
+.theme-blue-courtyard .event-card {
+  border-top: 3px solid #718ca6;
+  box-shadow: 0 8px 22px #183a5b13;
+}
+
+@media (max-width: 600px) {
+  .theme-blue-courtyard .hero-visual {
+    border-radius: 75px 75px 3px 3px;
+  }
+}
