@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="A sample wedding invitation for Groom and Bride.">
+  <title>Groom &amp; Bride · Ivory Editorial</title>
+  <link rel="stylesheet" href="base.css">
+  <link rel="stylesheet" href="theme.css">
+  <script src="config.js" defer></script>
+  <script src="site.js" defer></script>
+</head>
+<body>
+  <a class="ivory-skip-link" href="#main">Skip to content</a>
+  <header class="ivory-header" id="top">
+    <div class="ivory-header-inner">
+      <a class="ivory-monogram" href="#top" aria-label="Wedding invitation home">
+        <span data-field="initials">G &amp; B</span>
+      </a>
+      <nav class="ivory-nav" aria-label="Wedding website">
+        <a href="#story">Our story</a>
+        <a href="#schedule">Schedule</a>
+        <a href="#rsvp">RSVP</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main" tabindex="-1">
+    <section class="ivory-hero ivory-frame" aria-labelledby="wedding-heading">
+      <div class="ivory-hero-copy">
+        <p class="ivory-eyebrow">Together with their families</p>
+        <h1 class="ivory-names" id="wedding-heading">
+          <span data-field="partnerOne">Groom</span>
+          <span class="ivory-name-accent"><span class="ivory-amp">&amp;</span> <span data-field="partnerTwo">Bride</span></span>
+        </h1>
+        <p class="ivory-hero-date" data-field="dateLabel">19–21 November 2027</p>
+        <p class="ivory-hero-place" data-field="location">New Delhi, India</p>
+        <p class="ivory-invitation" data-field="intro">Please join us in New Delhi for a weekend of good food, familiar faces and the people we love.</p>
+        <a class="ivory-text-link" href="#schedule">See the schedule <span aria-hidden="true">↘</span></a>
+      </div>
+      <figure class="ivory-hero-image">
+        <img src="hero.webp" alt="An ivory-toned wedding setting with greenery" width="1536" height="1024" fetchpriority="high">
+      </figure>
+    </section>
+
+    <section class="ivory-story" id="story" aria-labelledby="story-heading">
+      <div class="ivory-story-inner ivory-frame">
+        <h2 id="story-heading">Our story</h2>
+        <p data-field="story">We met through friends who insisted we would get along. They were right. Years later, those same friends will be there as we start our next chapter together.</p>
+      </div>
+    </section>
+
+    <section class="ivory-schedule ivory-frame" id="schedule" aria-labelledby="schedule-heading">
+      <div class="ivory-section-heading">
+        <h2 id="schedule-heading">The celebrations</h2>
+      </div>
+      <div class="ivory-events" data-events></div>
+      <noscript><p>Enable JavaScript to see the latest schedule and venue details.</p></noscript>
+    </section>
+
+    <section class="ivory-rsvp" id="rsvp" aria-labelledby="rsvp-heading">
+      <div class="ivory-rsvp-inner ivory-frame">
+        <h2 id="rsvp-heading">Will you join us?</h2>
+        <a class="ivory-button" data-rsvp hidden>Send your RSVP</a>
+        <p data-rsvp-note>This preview uses sample wedding details.</p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="ivory-footer ivory-frame">
+    <p><span data-field="partnerOne">Groom</span> &amp; <span data-field="partnerTwo">Bride</span></p>
+    <a class="ivory-text-link" href="#top">Back to top <span aria-hidden="true">↑</span></a>
+  </footer>
+</body>
+</html>
