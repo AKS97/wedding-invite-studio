@@ -1,0 +1,56 @@
+body.theme-wedding-weekend {
+  --paper: #eff4e8;
+  --surface: #fbfcec;
+  --ink: #172c23;
+  --muted: #486054;
+  --accent: #214e3e;
+  --line: #b6c8ac;
+  --accent-ink: #f9fbea;
+  --display: "Aptos Display", "Trebuchet MS", system-ui, sans-serif;
+  --veil: #143427aa;
+  --art-position: center 57%;
+  background-image: linear-gradient(180deg, #deebd9, var(--paper) 34rem);
+}
+
+.theme-wedding-weekend .brand { color: var(--accent); }
+
+.theme-wedding-weekend .hero h1,
+.theme-wedding-weekend .schedule h2,
+.theme-wedding-weekend .notes h2 {
+  font-weight: 700;
+  letter-spacing: -.065em;
+}
+
+.theme-wedding-weekend .hero-visual {
+  border-radius: 10px 10px 3.5rem 10px;
+  box-shadow: 0 14px 38px -30px #214e3e;
+}
+
+.theme-wedding-weekend .event-tabs {
+  gap: .45rem;
+}
+
+.theme-wedding-weekend .event-tabs [role="tab"] {
+  border-radius: 7px;
+  text-align: center;
+}
+
+.theme-wedding-weekend .event-tabs [aria-selected="true"] {
+  border-color: var(--accent);
+  color: var(--accent-ink);
+  background: var(--accent);
+  box-shadow: inset 0 -3px #dbc16a;
+}
+
+.theme-wedding-weekend .event-card {
+  border-radius: 8px;
+  border-inline-start: 4px solid #71926d;
+}
+
+.theme-wedding-weekend .notes {
+  margin-bottom: clamp(28px, 5vw, 72px);
+  padding-inline: clamp(18px, 4vw, 44px);
+  border: 1px solid #abc1a9;
+  border-radius: 16px;
+  background: #e1ead9;
+}
