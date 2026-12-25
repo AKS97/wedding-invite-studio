@@ -1,0 +1,47 @@
+.theme-ivory-photo-story {
+  --paper: #f4f2ed;
+  --surface: #fbfaf6;
+  --ink: #25231f;
+  --muted: #5b564f;
+  --accent: #785541;
+  --accent-ink: #ffffff;
+  --line: #c9bfb1;
+  --display: 'Bodoni MT', 'Didot', Georgia, serif;
+  --art-position: 50% 30%;
+}
+
+.theme-ivory-photo-story .site-header {
+  border-bottom-style: double;
+  border-bottom-width: 3px;
+}
+
+.theme-ivory-photo-story .hero-copy h1 {
+  font-weight: 400;
+  font-size: clamp(3rem, 8.8vw, 8.3rem);
+  letter-spacing: -.078em;
+}
+
+.theme-ivory-photo-story .hero-visual {
+  border: 1px solid #ad9e8d;
+  border-radius: 0;
+  background: var(--surface);
+  box-shadow: 0 0 0 6px var(--surface), 0 0 0 7px var(--line);
+}
+
+.theme-ivory-photo-story .hero-art { filter: saturate(.84); }
+
+@media (min-width: 721px) {
+  .theme-ivory-photo-story .hero--editorial .hero-art { aspect-ratio: 1.8; }
+}
+
+.theme-ivory-photo-story .event-card {
+  border-radius: 0;
+  border-top: 2px solid var(--ink);
+  box-shadow: none;
+}
+
+.theme-ivory-photo-story .notes { border-top: 1px solid var(--line); }
+
+@media (max-width: 380px) {
+  .theme-ivory-photo-story .hero-copy h1 { font-size: clamp(2.55rem, 13vw, 3rem); }
+}
