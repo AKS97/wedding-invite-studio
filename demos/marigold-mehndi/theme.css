@@ -1,0 +1,381 @@
+.marigold {
+  --paper: #fff5de;
+  --ink: #282818;
+  --burnt: #9c3c14;
+  --marigold: #f8ad31;
+  --leaf: #dce375;
+  --line: #72644055;
+  --display: "Iowan Old Style", "Palatino Linotype", Palatino, Georgia, serif;
+  margin: 0;
+  color: var(--ink);
+  background: var(--paper);
+  font-family: system-ui, sans-serif;
+  line-height: 1.55;
+}
+
+.marigold *,
+.marigold *::before,
+.marigold *::after {
+  box-sizing: border-box;
+}
+
+.marigold a {
+  color: inherit;
+}
+
+.marigold a:focus-visible {
+  outline: 2px solid var(--burnt);
+  outline-offset: 4px;
+}
+
+.marigold .skip-to-content {
+  position: fixed;
+  top: .5rem;
+  left: .5rem;
+  z-index: 2;
+  padding: .5rem .9rem;
+  transform: translateY(-150%);
+  background: var(--paper);
+}
+
+.marigold .skip-to-content:focus {
+  transform: none;
+}
+
+.marigold-header {
+  border-bottom: 1px solid var(--line);
+}
+
+.marigold-header-inner,
+.marigold-hero,
+.marigold-schedule-inner,
+.marigold-story,
+.marigold-rsvp,
+.marigold-footer {
+  width: min(100% - clamp(2rem, 8vw, 9rem), 78rem);
+  margin-inline: auto;
+}
+
+.marigold-header-inner {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  min-height: 4.5rem;
+  gap: 1rem;
+}
+
+.marigold-mark {
+  font: 700 1.55rem/1 var(--display);
+  text-decoration: none;
+  white-space: nowrap;
+}
+
+.marigold-nav {
+  display: flex;
+  align-items: center;
+  gap: clamp(.75rem, 3vw, 2.5rem);
+  font-size: .86rem;
+  font-weight: 650;
+}
+
+.marigold-nav a,
+.marigold-footer a {
+  text-decoration-thickness: 1px;
+  text-underline-offset: .28em;
+}
+
+.marigold-nav a:not(:hover),
+.marigold-footer a:not(:hover) {
+  text-decoration-color: transparent;
+}
+
+.marigold .marigold-nav-rsvp {
+  padding: .45em .9em;
+  border: 1px solid currentColor;
+  border-radius: 999px;
+}
+
+.marigold-hero {
+  display: grid;
+  grid-template-columns: minmax(0, .9fr) minmax(0, 1.1fr);
+  align-items: center;
+  column-gap: clamp(2rem, 6vw, 6rem);
+  padding-block: clamp(2rem, 6vw, 5.25rem);
+}
+
+.marigold-hero-copy {
+  padding-block: 1rem;
+}
+
+.marigold-location {
+  display: flex;
+  align-items: center;
+  gap: .7rem;
+  margin-bottom: 1.5rem;
+  font-size: .8rem;
+  font-weight: 750;
+  letter-spacing: .12em;
+  text-transform: uppercase;
+}
+
+.marigold-flower {
+  display: inline-block;
+  flex: none;
+  width: 1.65rem;
+  aspect-ratio: 1;
+  background:
+    radial-gradient(circle closest-side, var(--burnt) 98%, transparent) center / 24% 24% no-repeat,
+    radial-gradient(circle closest-side, var(--marigold) 98%, transparent) center top / 44% 44% no-repeat,
+    radial-gradient(circle closest-side, var(--marigold) 98%, transparent) center bottom / 44% 44% no-repeat,
+    radial-gradient(circle closest-side, var(--marigold) 98%, transparent) left 10% top 18% / 44% 44% no-repeat,
+    radial-gradient(circle closest-side, var(--marigold) 98%, transparent) right 10% top 18% / 44% 44% no-repeat,
+    radial-gradient(circle closest-side, var(--marigold) 98%, transparent) left 10% bottom 18% / 44% 44% no-repeat,
+    radial-gradient(circle closest-side, var(--marigold) 98%, transparent) right 10% bottom 18% / 44% 44% no-repeat;
+}
+
+.marigold-names {
+  margin: 0;
+  font: 400 clamp(3.5rem, 8.6vw, 8.8rem)/.83 var(--display);
+  letter-spacing: -.075em;
+  overflow-wrap: anywhere;
+}
+
+.marigold-second-name {
+  display: block;
+}
+
+.marigold-second-name em {
+  color: var(--burnt);
+  font-size: .67em;
+  font-weight: 400;
+}
+
+.marigold-date {
+  margin: 1.8rem 0 .5rem;
+  color: var(--burnt);
+  font-weight: 750;
+  font-size: clamp(1.05rem, 2vw, 1.4rem);
+}
+
+.marigold-intro {
+  max-width: 31ch;
+  margin: 0 0 1.45rem;
+}
+
+.marigold .marigold-button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: .9rem;
+  padding: .75rem 1.1rem;
+  border: 1px solid var(--ink);
+  border-radius: 999px;
+  color: var(--paper);
+  background: var(--ink);
+  font-size: .87rem;
+  font-weight: 700;
+  text-decoration: none;
+}
+
+.marigold .marigold-button:hover {
+  color: var(--ink);
+  background: var(--leaf);
+}
+
+.marigold-picture {
+  align-self: stretch;
+  display: grid;
+  align-items: end;
+  min-height: clamp(24rem, 42vw, 36rem);
+  margin: 0;
+  padding: clamp(.7rem, 1.6vw, 1.35rem);
+  overflow: hidden;
+  border: 1px solid var(--line);
+  border-radius: 50% 50% .15rem .15rem / 26% 26% .15rem .15rem;
+  background: var(--leaf);
+}
+
+.marigold-picture img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  max-height: 36rem;
+  border-radius: 50% 50% .15rem .15rem / 25% 25% .15rem .15rem;
+  object-fit: cover;
+  object-position: center;
+}
+
+.marigold-schedule {
+  padding-block: clamp(2.4rem, 6vw, 5rem);
+  border-block: 1px solid var(--line);
+  background: #f7e3aa;
+}
+
+.marigold-section-title {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  margin-bottom: 1.5rem;
+}
+
+.marigold h2 {
+  margin: 0;
+  font: 400 clamp(2.2rem, 5vw, 4.8rem)/1 var(--display);
+  letter-spacing: -.065em;
+}
+
+.marigold-section-title .marigold-flower {
+  width: clamp(2rem, 6vw, 4.5rem);
+}
+
+.marigold-events {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 14rem), 1fr));
+  gap: .85rem;
+}
+
+.marigold .event {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: .45rem;
+  min-height: 10.5rem;
+  padding: 1.15rem;
+  border: 1px solid var(--line);
+  border-radius: .2rem 1.6rem .2rem .2rem;
+  background: var(--paper);
+}
+
+.marigold .event:nth-child(4n + 2) {
+  background: #f7bc62;
+}
+
+.marigold .event:nth-child(4n + 3) {
+  background: #ecd3b5;
+}
+
+.marigold .event:nth-child(4n + 4) {
+  background: var(--leaf);
+}
+
+.marigold .event-title {
+  margin: 0;
+  font: 400 clamp(1.55rem, 3vw, 2.2rem)/1 var(--display);
+  letter-spacing: -.045em;
+  overflow-wrap: anywhere;
+}
+
+.marigold .event-details,
+.marigold .event-venue {
+  margin: 0;
+  font-size: .87rem;
+}
+
+.marigold .event-details {
+  font-weight: 700;
+}
+
+.marigold .event-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: .35rem .75rem;
+  margin-top: auto;
+  padding-top: .35rem;
+}
+
+.marigold .event-links a {
+  font-size: .78rem;
+  font-weight: 700;
+  text-underline-offset: .22em;
+}
+
+.marigold-story {
+  display: grid;
+  grid-template-columns: minmax(0, .8fr) minmax(0, 1.2fr);
+  align-items: baseline;
+  gap: 1.35rem 3rem;
+  padding-block: clamp(2.7rem, 7vw, 6rem);
+}
+
+.marigold-story p {
+  max-width: 50ch;
+  margin: 0;
+  font-size: clamp(1rem, 2.25vw, 1.25rem);
+  white-space: pre-line;
+}
+
+.marigold-rsvp {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem 2rem;
+  padding: clamp(1.5rem, 5vw, 3.5rem);
+  border: 1px solid var(--line);
+  border-radius: .2rem 2.5rem .2rem .2rem;
+  background: var(--leaf);
+}
+
+.marigold-rsvp p {
+  margin: .6rem 0 0;
+}
+
+.marigold .marigold-rsvp-button:hover {
+  background: var(--paper);
+}
+
+.marigold-footer {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: center;
+  gap: .6rem 1rem;
+  padding-block: 1.6rem;
+  font-size: .87rem;
+}
+
+.marigold-footer p {
+  margin: 0;
+  font-weight: 750;
+}
+
+.marigold [hidden] {
+  display: none;
+}
+
+@media (max-width: 47rem) {
+  .marigold-hero {
+    grid-template-columns: 1fr;
+    gap: 1.6rem;
+  }
+
+  .marigold-hero-copy {
+    padding-block: 0;
+  }
+
+  .marigold-location {
+    margin-bottom: 1.1rem;
+  }
+
+  .marigold-names {
+    font-size: clamp(3.45rem, 13vw, 6.3rem);
+  }
+
+  .marigold-date {
+    margin-top: 1.4rem;
+  }
+
+  .marigold-picture {
+    min-height: 0;
+    aspect-ratio: 1.15;
+  }
+
+  .marigold-picture img {
+    min-height: 0;
+  }
+
+  .marigold-story {
+    grid-template-columns: 1fr;
+  }
+}

@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#fff5de">
+  <meta name="description" content="A sample wedding invitation for Groom and Bride.">
+  <title>Groom &amp; Bride · Marigold &amp; Mehndi</title>
+  <link rel="stylesheet" href="base.css">
+  <link rel="stylesheet" href="theme.css">
+  <script src="config.js" defer></script>
+  <script src="site.js" defer></script>
+</head>
+<body class="marigold" id="top">
+  <a class="skip-to-content" href="#main">Skip to content</a>
+
+  <header class="marigold-header">
+    <div class="marigold-header-inner">
+      <a class="marigold-mark" href="#top" aria-label="Back to top">
+        <span data-field="initials">G &amp; B</span>
+      </a>
+      <nav class="marigold-nav" aria-label="Wedding navigation">
+        <a href="#schedule">Schedule</a>
+        <a href="#story">Our story</a>
+        <a class="marigold-nav-rsvp" href="#rsvp">RSVP</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="marigold-hero" aria-labelledby="couple">
+      <div class="marigold-hero-copy">
+        <div class="marigold-location">
+          <span class="marigold-flower" aria-hidden="true"></span>
+          <span data-field="location">Udaipur, India</span>
+        </div>
+        <h1 class="marigold-names" id="couple">
+          <span data-field="partnerOne">Groom</span>
+          <span class="marigold-second-name"><em>&amp;</em> <span data-field="partnerTwo">Bride</span></span>
+        </h1>
+        <p class="marigold-date" data-field="dateLabel">19–21 November 2027</p>
+        <p class="marigold-intro" data-field="intro">Pack something colourful. We’re getting married by the lake, and we’d love you to be there.</p>
+        <a class="marigold-button" href="#schedule">Explore the weekend <span aria-hidden="true">↓</span></a>
+      </div>
+      <figure class="marigold-picture">
+        <img src="hero.webp" alt="" width="1536" height="1024" fetchpriority="high">
+      </figure>
+    </section>
+
+    <section class="marigold-schedule" id="schedule" aria-labelledby="schedule-title">
+      <div class="marigold-schedule-inner">
+        <div class="marigold-section-title">
+          <h2 id="schedule-title">The weekend</h2>
+          <span class="marigold-flower" aria-hidden="true"></span>
+        </div>
+        <div class="marigold-events" data-events></div>
+      </div>
+    </section>
+
+    <section class="marigold-story" id="story" aria-labelledby="story-title">
+      <h2 id="story-title">Our story</h2>
+      <p data-field="story">One extra-long weekend in Udaipur turned a casual visit into our favourite memory. This time, we’re bringing the people who make it feel like home.</p>
+    </section>
+
+    <section class="marigold-rsvp" id="rsvp" aria-labelledby="rsvp-title">
+      <div>
+        <h2 id="rsvp-title">See you there?</h2>
+        <p data-rsvp-note>This preview uses sample wedding details.</p>
+      </div>
+      <a class="marigold-button marigold-rsvp-button" data-rsvp hidden>Send your RSVP <span aria-hidden="true">↗</span></a>
+    </section>
+  </main>
+
+  <footer class="marigold-footer">
+    <p><span data-field="partnerOne">Groom</span> <span aria-hidden="true">&amp;</span> <span data-field="partnerTwo">Bride</span></p>
+    <a href="#top">Back to top <span aria-hidden="true">↑</span></a>
+  </footer>
+</body>
+</html>
