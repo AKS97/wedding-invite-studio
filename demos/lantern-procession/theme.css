@@ -1,0 +1,53 @@
+.theme-lantern-procession {
+  --paper: #211b32;
+  --surface: #31253c;
+  --ink: #fff5dc;
+  --muted: #e0cfdb;
+  --accent: #f4bd77;
+  --accent-ink: #331d28;
+  --line: #6d5063;
+  --display: "Constantia", Georgia, serif;
+  --veil: linear-gradient(90deg, #231b31fa 0%, #261d32e0 31%, #261d3266 57%, #261d3214 100%);
+  --art-position: 59% 50%;
+  color-scheme: dark;
+  background-image: radial-gradient(ellipse at 74% 0, #49314f 0%, #211b32 64%);
+}
+
+.theme-lantern-procession .site-header {
+  border-color: #8b5868;
+}
+
+.theme-lantern-procession .brand {
+  color: #f4bd77;
+}
+
+.theme-lantern-procession .hero {
+  border: 1px solid #b67d65;
+}
+
+.theme-lantern-procession .hero-copy {
+  color: #fff5dc;
+}
+
+.theme-lantern-procession .hero-copy em {
+  color: #f4bd77;
+}
+
+.theme-lantern-procession .hero-visual {
+  border-radius: inherit;
+}
+
+.theme-lantern-procession .event-card {
+  border-left: 2px solid #b77d61;
+}
+
+.theme-lantern-procession .notes {
+  border-color: #a06b6a;
+}
+
+@media (max-width: 600px) {
+  .theme-lantern-procession {
+    --veil: linear-gradient(90deg, #231b31ef 0%, #261d32cb 55%, #261d3270 100%);
+    --art-position: 61% 50%;
+  }
+}
