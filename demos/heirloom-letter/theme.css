@@ -1,0 +1,78 @@
+body.theme-heirloom-letter {
+  --paper: #f4e9db;
+  --surface: #fff9ed;
+  --ink: #392326;
+  --muted: #6b4e4e;
+  --accent: #752f46;
+  --line: #c8a895;
+  --accent-ink: #fff7e8;
+  --display: "Baskerville Old Face", "Palatino Linotype", Georgia, serif;
+  --veil: #31151ecc;
+  --art-position: center 51%;
+  background-image: radial-gradient(ellipse at 54% 13%, #fff6e7, transparent 45rem);
+}
+
+.theme-heirloom-letter .site-header,
+.theme-heirloom-letter .site-footer {
+  border-color: #9f725f;
+}
+
+.theme-heirloom-letter .brand {
+  color: var(--accent);
+  letter-spacing: .025em;
+}
+
+.theme-heirloom-letter .hero-copy {
+  padding-block: clamp(22px, 4vw, 48px);
+}
+
+.theme-heirloom-letter .hero-visual {
+  border: 6px double #cfaf89;
+  border-radius: 2px;
+  background: #4f2330;
+  box-shadow: 0 16px 40px -30px #3e1f2a;
+}
+
+.theme-heirloom-letter .hero-detail {
+  border: 4px double #b2896e;
+  border-radius: 2px;
+  color: var(--ink);
+  background: var(--surface);
+  box-shadow: 0 14px 32px #3c20254d;
+}
+
+.theme-heirloom-letter .hero-detail:not([hidden]) {
+  animation: letter-appears .44s ease-out both;
+}
+
+.theme-heirloom-letter .reveal-button {
+  border-radius: 1px;
+  box-shadow: inset 0 0 0 3px var(--accent), inset 0 0 0 4px #f0c59975;
+}
+
+.theme-heirloom-letter .event-card {
+  border-radius: 1px;
+  border-block-start: 3px double #c69c83;
+}
+
+@keyframes letter-appears {
+  from { opacity: 0; translate: 0 30px; }
+  to { opacity: 1; translate: 0 0; }
+}
+
+@media (min-width: 900px) {
+  .theme-heirloom-letter .hero-detail {
+    inset: 43% auto auto 62%;
+    width: min(33%, 360px);
+    padding: 10px;
+    transform: translate(-50%, -50%);
+    border: 0;
+    text-align: center;
+    background: transparent;
+    box-shadow: none;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .theme-heirloom-letter .hero-detail:not([hidden]) { animation: none; }
+}
