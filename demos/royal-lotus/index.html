@@ -1,0 +1,85 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#361216">
+  <meta name="description" content="A sample wedding invitation for Groom and Bride.">
+  <title>Groom &amp; Bride · Royal Lotus</title>
+  <link rel="stylesheet" href="base.css">
+  <link rel="stylesheet" href="theme.css">
+  <script src="config.js" defer></script>
+  <script src="site.js" defer></script>
+</head>
+<body class="royal-lotus">
+  <a class="skip-link" href="#top">Skip to the invitation</a>
+  <header class="lotus-header">
+    <div class="lotus-wrap lotus-nav">
+      <a class="lotus-wordmark" href="#top">
+        <span class="lotus-seal" aria-hidden="true"><span data-field="initials">G &amp; B</span></span>
+        <span>Wedding Invitation</span>
+      </a>
+      <nav aria-label="Invitation">
+        <a href="#schedule">Schedule</a>
+        <a href="#rsvp">RSVP</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="top" tabindex="-1">
+    <section class="lotus-hero lotus-wrap" aria-labelledby="couple">
+      <div class="lotus-hero-copy">
+        <span class="lotus-ornament" aria-hidden="true"><i></i></span>
+        <p class="lotus-label">Together with our families</p>
+        <h1 id="couple"><span data-field="partnerOne">Groom</span><span class="lotus-amp">&amp;</span><span data-field="partnerTwo">Bride</span></h1>
+        <p class="lotus-date" data-field="dateLabel">19–21 November 2027</p>
+        <p class="lotus-location" data-field="location">Jaipur, India</p>
+        <a class="lotus-button" href="#schedule">Open the invitation <span aria-hidden="true">↓</span></a>
+      </div>
+      <figure class="lotus-arch">
+        <div class="lotus-arch-line">
+          <img data-hero src="hero.webp" alt="A warmly lit palace courtyard at dusk" width="1200" height="800" fetchpriority="high">
+        </div>
+        <span class="lotus-arch-diamond" aria-hidden="true"></span>
+      </figure>
+    </section>
+
+    <section class="lotus-intro" aria-label="Welcome">
+      <div class="lotus-wrap">
+        <p class="lotus-invite-copy" data-field="intro">Together with our families, we invite you to join us for three days of celebration in Jaipur.</p>
+        <p class="lotus-story" data-field="story">Our story began over a shared pot of chai and a conversation that lasted well past closing. We can’t wait to bring our favourite people together in Jaipur to write the next chapter.</p>
+        <div class="lotus-countdown" data-countdown hidden aria-label="Wedding countdown">
+          <div><strong data-count="days">0</strong><span>Days</span></div>
+          <div><strong data-count="hours">0</strong><span>Hours</span></div>
+          <div><strong data-count="minutes">0</strong><span>Minutes</span></div>
+        </div>
+      </div>
+    </section>
+
+    <section id="schedule" class="lotus-schedule" aria-labelledby="schedule-title">
+      <div class="lotus-wrap">
+        <header class="lotus-section-heading">
+          <span class="lotus-ornament" aria-hidden="true"><i></i></span>
+          <h2 id="schedule-title">The Celebrations</h2>
+        </header>
+        <div class="lotus-events" data-events></div>
+        <noscript><p>Please enable JavaScript to view the schedule.</p></noscript>
+      </div>
+    </section>
+
+    <section id="rsvp" class="lotus-rsvp lotus-wrap" aria-labelledby="rsvp-title">
+      <span class="lotus-ornament" aria-hidden="true"><i></i></span>
+      <h2 id="rsvp-title">Kindly Reply</h2>
+      <p data-rsvp-note>This preview uses sample wedding details.</p>
+      <a class="lotus-button" data-rsvp hidden>Reply to the invitation <span aria-hidden="true">↗</span></a>
+    </section>
+  </main>
+
+  <footer class="lotus-footer">
+    <div class="lotus-wrap">
+      <span><span data-field="partnerOne">Groom</span> &amp; <span data-field="partnerTwo">Bride</span></span>
+      <a href="#top">Back to top <span aria-hidden="true">↑</span></a>
+    </div>
+  </footer>
+</body>
+</html>
