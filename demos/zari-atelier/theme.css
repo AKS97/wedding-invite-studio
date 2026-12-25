@@ -1,0 +1,46 @@
+.theme-zari-atelier {
+  --paper: #fbf3e9;
+  --surface: #fff9f2;
+  --ink: #3e2539;
+  --muted: #6d5365;
+  --accent: #653956;
+  --accent-ink: #fff6e6;
+  --line: #d9c2ba;
+  --display: "Palatino Linotype", "Book Antiqua", Georgia, serif;
+  --art-position: 52% 50%;
+  background-image: linear-gradient(125deg, #f8ede2, #fffbf4 62%, #f4e4dd);
+}
+
+.theme-zari-atelier .site-header {
+  border-bottom: 3px double var(--line);
+}
+
+.theme-zari-atelier .brand {
+  letter-spacing: .065em;
+}
+
+.theme-zari-atelier .hero-visual {
+  border: 8px solid #e9d6c9;
+  border-radius: 0 6rem 0 6rem;
+  box-shadow: 0 20px 45px #49264524;
+}
+
+.theme-zari-atelier .hero-detail {
+  border-left: 3px solid #9f7850;
+}
+
+.theme-zari-atelier .reveal-button {
+  border-radius: 4px;
+  box-shadow: inset 0 0 0 1px #d3b48280;
+}
+
+.theme-zari-atelier .event-card {
+  border: 3px double var(--line);
+}
+
+@media (max-width: 600px) {
+  .theme-zari-atelier .hero-visual {
+    border-width: 5px;
+    border-radius: 0 3rem 0 3rem;
+  }
+}
